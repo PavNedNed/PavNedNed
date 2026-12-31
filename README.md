@@ -1,4 +1,5 @@
 ## Hi there 👋
+Pavel Nedelchev · Aspiring Front-End Developer · Sofia, Bulgaria
 
 <!--
 **PavNedNed/PavNedNed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
