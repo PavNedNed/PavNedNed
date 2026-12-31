@@ -21,7 +21,7 @@ Pavel Nedelchev · Aspiring Front-End Developer · Sofia, Bulgaria
 </p>
 
 ## Performance
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=PavNedNed&layout=compact)
+![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=PavNedNed&layout=compact&theme=dark)
 
 <!--
 **PavNedNed/PavNedNed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
