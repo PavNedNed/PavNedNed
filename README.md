@@ -2,10 +2,10 @@
 Pavel Nedelchev · Aspiring Front-End Developer · Sofia, Bulgaria
 
 ## About me
-✨ Writing code (and squashing bugs) since 2024
-📚 Currently focused on React and React Native
-🎯 Goal: Build expertise in modern web and mobile development alongside emerging AI automation technologies
-🎲 Dream job: Making cool stuff—websites, web games, and mobile games
+✨ Writing code (and squashing bugs) since 2024  
+📚 Currently focused on React and React Native  
+🎯 Goal: Build expertise in modern web and mobile development alongside emerging AI automation technologies  
+🎲 Dream job: Making cool stuff—websites, web games, and mobile games  
 
 ## What I'm Looking For
 🧳 Open to work · Seeking a Junior role · Sofia, Bulgaria
